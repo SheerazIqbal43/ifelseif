@@ -1,0 +1,5 @@
+{
+  "name": "C Conditional Structure",
+  "description": "An interactive tool to visualize how conditional structures (if, else if, else) work in the C programming language. Watch animations of decision paths and see live evaluation of conditions.",
+  "requestFramePermissions": []
+}
